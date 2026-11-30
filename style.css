@@ -720,3 +720,50 @@ body.dark-mode .brand-name em { color: #cbd0a1; }
   .header-actions { gap: 9px; }
   .theme-toggle { min-height: 30px; padding: 5px 8px; }
 }
+
+
+/* Minimal, integrated theme switch: no visible button outline. */
+.header-actions .theme-toggle {
+  width: 34px;
+  height: 34px;
+  min-height: 34px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0 !important;
+  outline: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--olive-deep);
+  box-shadow: none;
+  cursor: pointer;
+}
+.header-actions .theme-toggle-label { display: none; }
+.header-actions .theme-toggle-icon {
+  font-size: 19px;
+  line-height: 1;
+  transition: transform .25s ease, color .25s ease;
+}
+.header-actions .theme-toggle:hover {
+  background: rgba(116,121,79,.10);
+  border: 0 !important;
+}
+.header-actions .theme-toggle:hover .theme-toggle-icon { transform: rotate(-12deg); }
+.header-actions .theme-toggle:focus-visible {
+  outline: 2px solid rgba(116,121,79,.55);
+  outline-offset: 3px;
+}
+body.dark-mode .header-actions .theme-toggle {
+  background: transparent;
+  color: #d6d8b5;
+}
+body.dark-mode .header-actions .theme-toggle:hover {
+  background: rgba(190,199,149,.12);
+}
+body.dark-mode .header-actions .theme-toggle:focus-visible {
+  outline-color: rgba(190,199,149,.7);
+}
+@media (prefers-reduced-motion: reduce) {
+  .header-actions .theme-toggle-icon { transition: none; }
+}
