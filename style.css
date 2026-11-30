@@ -490,3 +490,89 @@ h1 i, h2 i, .paper-title i, .mini-sheet strong i,
 @media (prefers-reduced-motion: reduce) {
   .product-visual { transition: none; }
 }
+
+/* Compact header theme switch */
+.header-actions { display: flex; align-items: center; gap: 22px; }
+.theme-toggle {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  min-height: 34px; padding: 6px 11px; border: 1px solid rgba(116,121,79,.42);
+  border-radius: 999px; background: transparent; color: var(--olive-deep);
+  font: 500 10px var(--sans); letter-spacing: .06em; cursor: pointer;
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+.theme-toggle:hover { background: var(--olive-soft); }
+.theme-toggle-icon { font-size: 15px; line-height: 1; }
+@media (max-width: 850px) {
+  .site-header { flex-wrap: wrap; }
+  .header-actions { margin-left: auto; gap: 14px; }
+}
+@media (max-width: 560px) {
+  .header-actions { gap: 10px; }
+  .theme-toggle { min-height: 32px; padding: 5px 9px; }
+  .header-link { font-size: 10px; }
+}
+
+/* Dark mode: deep olive-charcoal, warm paper text and soft sage highlights. */
+body.dark-mode {
+  --cream: #20251f;
+  --paper: #2a3028;
+  --ink: #eeeadd;
+  --muted: #b7b9a9;
+  --sage: #a4ad87;
+  --sage-dark: #b2bd91;
+  --sage-pale: #343d30;
+  --sand: #34352d;
+  --line: #454b3f;
+  --olive: #b0b98b;
+  --olive-deep: #c1ca9c;
+  --olive-soft: #30382d;
+  --olive-wash: #282f26;
+  background: #20251f;
+  color: #eeeadd;
+}
+body.dark-mode .announcement { background: #30382d; color: #c1ca9c; }
+body.dark-mode .site-header { border-color: #41483b; }
+body.dark-mode .main-nav, body.dark-mode .hero-intro,
+body.dark-mode .section-side-note, body.dark-mode .product-info p,
+body.dark-mode .plan-description, body.dark-mode .plan-card ul,
+body.dark-mode .faq-heading > p, body.dark-mode .faq-list details p,
+body.dark-mode .about-copy > p, body.dark-mode .hero-note,
+body.dark-mode .collection-footnote { color: #c0c1b4; }
+body.dark-mode .header-link { border-color: #87916b; }
+body.dark-mode .theme-toggle { color: #d3d9b8; border-color: #87916b; }
+body.dark-mode .theme-toggle:hover { background: #394331; }
+body.dark-mode .primary-button { background: #879267; color: #171d17; }
+body.dark-mode .primary-button:hover { background: #a0aa7c; }
+body.dark-mode .intro-strip, body.dark-mode .quote-band,
+body.dark-mode .site-footer, body.dark-mode .faq-section { background: #2b3328; }
+body.dark-mode .visual-weekly, body.dark-mode .visual-study { background: #303a2d; }
+body.dark-mode .visual-money { background: #39372c; }
+body.dark-mode .art-wash, body.dark-mode .about-circle { background: #30392d; }
+body.dark-mode .mini-sheet { background: #e9e7dc; color: #343a31; box-shadow: 0 18px 50px rgba(0,0,0,.24); }
+body.dark-mode .mini-sheet small, body.dark-mode .mini-sheet .mini-lines,
+body.dark-mode .mini-sheet .money-total, body.dark-mode .mini-sheet .task-row { color: #727765; }
+body.dark-mode .plan-card { background: #292f27; border-color: #48513f; }
+body.dark-mode .plan-featured { background: #333d2e; border-color: #697653; }
+body.dark-mode .plan-coming { background: #30372b; border-color: #48513f; }
+body.dark-mode .plan-card li::marker { color: #b4c18c; }
+body.dark-mode .product-tag { background: #394331; color: #c3cc9d; }
+body.dark-mode .faq-list, body.dark-mode .faq-list details { border-color: #485043; }
+body.dark-mode .faq-list summary { color: #eeeadd; }
+body.dark-mode .paper-rule, body.dark-mode .mini-lines i,
+body.dark-mode .task-row, body.dark-mode .money-bars { border-color: #d1d1c3; }
+body.dark-mode .money-bars i { background: #a6b27f; }
+body.dark-mode .closing-note, body.dark-mode .footer-bottom,
+body.dark-mode .site-footer p, body.dark-mode .footer-links { color: #c0c1b4; }
+body.dark-mode .collection::before, body.dark-mode .collection::after,
+body.dark-mode .membership::before, body.dark-mode .membership::after,
+body.dark-mode .about::before, body.dark-mode .about::after,
+body.dark-mode .plan-card::after { border-color: rgba(177,190,139,.48); }
+body.dark-mode .hero-sprig, body.dark-mode .tiny-leaf, body.dark-mode .quote-sprig,
+body.dark-mode .closing-sprig, body.dark-mode .card-leaf,
+body.dark-mode .about-branch, body.dark-mode .faq-leaf { stroke: #aab789; }
+body.dark-mode .product-arrow, body.dark-mode .about-signoff span,
+body.dark-mode .faq-list summary::after { color: #c1ca9c; }
+body.dark-mode .footer-brand em, body.dark-mode .brand-name em { color: #c1ca9c; }
+@media (prefers-reduced-motion: reduce) {
+  .theme-toggle { transition: none; }
+}
