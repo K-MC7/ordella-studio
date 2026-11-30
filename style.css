@@ -150,7 +150,6 @@ h2 { font-size: clamp(36px, 4vw, 49px); margin-bottom: 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
 
-
 /* Membership section — same calm visual language as the original page */
 .collection-continue { text-align: center; margin-top: 28px; }
 .membership { padding-top: 105px; padding-bottom: 115px; }
@@ -200,52 +199,59 @@ h2 { font-size: clamp(36px, 4vw, 49px); margin-bottom: 0; }
   .product-card .product-visual { transition: none; }
 }
 
-
-/* Readability and wider desktop layout refinement */
+/* Stronger desktop expansion: use the space marked on both sides in the reference. */
 @media (min-width: 851px) {
-  .section-shell { width: min(1320px, 91%); }
-  .site-header { padding-left: 4.5%; padding-right: 4.5%; }
-  .hero { min-height: 660px; grid-template-columns: 1.02fr .98fr; padding-top: 70px; padding-bottom: 105px; }
-  .hero-copy { padding-left: 3%; }
-  .hero-art { height: 490px; }
-  .art-wash { width: 430px; height: 430px; }
-  .preview-paper { width: 285px; min-height: 365px; padding: 25px 26px; }
-  .paper-title { font-size: 33px; }
-  .collection { padding-top: 112px; padding-bottom: 105px; }
-  .product-grid { gap: 30px; }
-  .product-visual { height: 345px; }
-  .mini-sheet { transform: scale(1.08) rotate(-3deg); }
-  .money-sheet { transform: scale(1.08) rotate(2deg); }
-  .study-sheet { transform: scale(1.08) rotate(-1deg); }
-  .about { gap: 75px; padding-top: 115px; padding-bottom: 120px; }
-  .about-art { min-height: 500px; }
-  .about-circle { width: 390px; height: 390px; }
-  .about-branch { width: 265px; height: 370px; }
-  .faq-section { padding-left: 4.5%; padding-right: 4.5%; }
-  .faq-shell { width: min(1240px, 100%); gap: 115px; }
+  .section-shell { width: min(1720px, 94%); }
+  .site-header { padding-left: 3%; padding-right: 3%; }
+  .hero { min-height: 720px; grid-template-columns: 1fr 1fr; column-gap: 5%; padding-top: 80px; padding-bottom: 115px; }
+  .hero-copy { padding-left: 4%; max-width: 760px; }
+  h1 { font-size: clamp(60px, 5.1vw, 88px); }
+  .hero-intro { max-width: 560px; font-size: 16px; }
+  .hero-art { height: 560px; }
+  .art-wash { width: min(34vw, 500px); height: min(34vw, 500px); }
+  .preview-paper { width: 320px; min-height: 410px; padding: 30px 32px; }
+  .paper-title { font-size: 38px; }
+  .collection { padding-top: 135px; padding-bottom: 130px; }
+  .section-heading { margin-bottom: 58px; }
+  h2 { font-size: clamp(44px, 4vw, 62px); }
+  .section-side-note { max-width: 420px; font-size: 14px; }
+  .product-grid { gap: clamp(28px, 3vw, 56px); }
+  .product-visual { height: clamp(360px, 27vw, 470px); }
+  .mini-sheet { width: 210px; height: 275px; padding: 22px 20px; transform: scale(1.12) rotate(-3deg); }
+  .money-sheet { transform: scale(1.12) rotate(2deg); }
+  .study-sheet { transform: scale(1.12) rotate(-1deg); }
+  .mini-sheet strong { font-size: 32px; }
+  .product-info { padding-top: 24px; }
+  .product-info h3 { font-size: 25px; }
+  .product-info p { font-size: 14px; }
+  .product-tag { font-size: 11px; }
+  .collection-footnote { font-size: 16px; }
+  .membership { padding-top: 130px; padding-bottom: 135px; }
+  .membership-heading { max-width: 850px; margin-bottom: 55px; }
+  .membership-heading > p:last-child { font-size: 15px; }
+  .plan-grid { gap: 30px; }
+  .plan-card { min-height: 390px; padding: 38px 36px 34px; }
+  .plan-card h3 { font-size: 32px; }
+  .plan-description, .plan-card ul { font-size: 13px; }
+  .plan-price { font-size: 20px; }
+  .plan-action { font-size: 12px; padding: 13px 16px; }
+  .quote-band { min-height: 290px; padding-left: 8%; padding-right: 8%; }
+  .quote-band p { font-size: clamp(30px, 3vw, 42px); }
+  .about { gap: clamp(70px, 8vw, 150px); padding-top: 150px; padding-bottom: 155px; }
+  .about-art { min-height: 560px; }
+  .about-circle { width: min(29vw, 460px); height: min(29vw, 460px); }
+  .about-branch { width: min(20vw, 310px); height: min(27vw, 430px); }
+  .about-copy > p:not(.eyebrow) { font-size: 15px; }
+  .about-copy .about-lead { font-size: 21px !important; }
+  .faq-section { padding: 130px 3% 140px; }
+  .faq-shell { width: min(1600px, 100%); gap: clamp(80px, 8vw, 150px); }
+  .faq-heading h2 { font-size: clamp(44px, 4vw, 62px); }
+  .faq-heading > p:not(.eyebrow), .faq-list details p { font-size: 14px; }
+  .faq-list summary { font-size: 21px; padding-top: 25px; padding-bottom: 25px; }
+  .closing { min-height: 420px; padding-top: 120px; padding-bottom: 110px; }
+  .closing-sprig { width: 110px; }
+  .site-footer { padding-left: 3%; padding-right: 3%; }
 }
-body { font-size: 15px; line-height: 1.8; }
-.main-nav { font-size: 12px; }
-.header-link { font-size: 12px; }
-.hero-intro { font-size: 14px; max-width: 455px; }
-.hero-note { font-size: 14px; }
-.eyebrow { font-size: 11px; }
-.section-side-note { font-size: 12px; max-width: 330px; }
-.product-info h3 { font-size: 21px; }
-.product-info p { font-size: 11px; }
-.product-tag { font-size: 9px; }
-.collection-footnote { font-size: 14px; }
-.about-copy > p:not(.eyebrow) { font-size: 13px; }
-.about-copy .about-lead { font-size: 18px !important; }
-.values-row span { font-size: 10px; }
-.faq-heading > p:not(.eyebrow), .faq-list details p { font-size: 12px; }
-.faq-list summary { font-size: 18px; }
-.membership-heading > p:last-child { font-size: 13px; }
-.plan-kicker { font-size: 9px; }
-.plan-description { font-size: 11px; }
-.plan-card ul { font-size: 11px; }
-.plan-action { font-size: 10px; }
-.membership-note { font-size: 13px; }
 @media (max-width: 850px) {
   .section-shell { width: 92%; }
   .hero { grid-template-columns: 1fr 1fr; }
