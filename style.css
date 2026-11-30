@@ -576,3 +576,147 @@ body.dark-mode .footer-brand em, body.dark-mode .brand-name em { color: #c1ca9c;
 @media (prefers-reduced-motion: reduce) {
   .theme-toggle { transition: none; }
 }
+
+
+/* Refined theme control and true-black dark palette. */
+.header-actions { gap: 16px; }
+.theme-toggle {
+  min-height: 31px;
+  padding: 5px 10px;
+  gap: 6px;
+  border: 1px solid rgba(98,105,67,.34);
+  border-radius: 6px;
+  background: rgba(231,232,217,.42);
+  color: #626943;
+  font-size: 10px;
+  letter-spacing: .045em;
+  line-height: 1;
+}
+.theme-toggle:hover {
+  background: #e7e8d9;
+  border-color: #74794f;
+}
+.theme-toggle-icon { font-size: 14px; }
+
+body.dark-mode {
+  --cream: #08090a;
+  --paper: #111315;
+  --ink: #f2f0e8;
+  --muted: #aaa99e;
+  --sage: #a9ad82;
+  --sage-dark: #c0c39b;
+  --sage-pale: #191c18;
+  --sand: #191a18;
+  --line: #292b27;
+  --olive: #b7bc8d;
+  --olive-deep: #cbd0a1;
+  --olive-soft: #151812;
+  --olive-wash: #10120f;
+  background: #08090a;
+  color: #f2f0e8;
+}
+body.dark-mode,
+body.dark-mode main { background-color: #08090a; }
+body.dark-mode .announcement { background: #121510; color: #bfc69a; }
+body.dark-mode .site-header {
+  background: #08090a;
+  border-color: #282b25;
+}
+body.dark-mode .main-nav,
+body.dark-mode .hero-intro,
+body.dark-mode .section-side-note,
+body.dark-mode .product-info p,
+body.dark-mode .plan-description,
+body.dark-mode .plan-card ul,
+body.dark-mode .faq-heading > p,
+body.dark-mode .faq-list details p,
+body.dark-mode .about-copy > p,
+body.dark-mode .hero-note,
+body.dark-mode .collection-footnote { color: #b9b8ad; }
+body.dark-mode .header-link {
+  border-color: #777e58;
+  color: #d0d2b0;
+}
+body.dark-mode .theme-toggle {
+  background: #171a15;
+  border-color: #555d40;
+  color: #d2d5ae;
+}
+body.dark-mode .theme-toggle:hover {
+  background: #252a1e;
+  border-color: #9da777;
+}
+body.dark-mode .primary-button {
+  background: #a3aa78;
+  color: #10120c;
+}
+body.dark-mode .primary-button:hover { background: #c0c79a; }
+body.dark-mode .intro-strip,
+body.dark-mode .quote-band,
+body.dark-mode .site-footer,
+body.dark-mode .faq-section {
+  background: #111410;
+}
+body.dark-mode .visual-weekly,
+body.dark-mode .visual-study { background: #171b15; }
+body.dark-mode .visual-money { background: #1b1a14; }
+body.dark-mode .art-wash,
+body.dark-mode .about-circle { background: #151a13; }
+body.dark-mode .mini-sheet {
+  background: #eeece1;
+  color: #303329;
+  box-shadow: 0 18px 50px rgba(0,0,0,.42);
+}
+body.dark-mode .mini-sheet small,
+body.dark-mode .mini-sheet .mini-lines,
+body.dark-mode .mini-sheet .money-total,
+body.dark-mode .mini-sheet .task-row { color: #737666; }
+body.dark-mode .plan-card {
+  background: #101210;
+  border-color: #30352a;
+}
+body.dark-mode .plan-featured {
+  background: #171c12;
+  border-color: #65704a;
+}
+body.dark-mode .plan-coming {
+  background: #141711;
+  border-color: #373d2d;
+}
+body.dark-mode .plan-card li::marker { color: #c0c995; }
+body.dark-mode .product-tag { background: #252b1c; color: #d0d6a5; }
+body.dark-mode .faq-list,
+body.dark-mode .faq-list details { border-color: #30332b; }
+body.dark-mode .faq-list summary { color: #f2f0e8; }
+body.dark-mode .paper-rule,
+body.dark-mode .mini-lines i,
+body.dark-mode .task-row,
+body.dark-mode .money-bars { border-color: #d1d1c3; }
+body.dark-mode .money-bars i { background: #a6b27f; }
+body.dark-mode .closing-note,
+body.dark-mode .footer-bottom,
+body.dark-mode .site-footer p,
+body.dark-mode .footer-links { color: #b9b8ad; }
+body.dark-mode .collection::before,
+body.dark-mode .collection::after,
+body.dark-mode .membership::before,
+body.dark-mode .membership::after,
+body.dark-mode .about::before,
+body.dark-mode .about::after,
+body.dark-mode .plan-card::after { border-color: rgba(183,190,141,.42); }
+body.dark-mode .hero-sprig,
+body.dark-mode .tiny-leaf,
+body.dark-mode .quote-sprig,
+body.dark-mode .closing-sprig,
+body.dark-mode .card-leaf,
+body.dark-mode .about-branch,
+body.dark-mode .faq-leaf { stroke: #aeb789; }
+body.dark-mode .product-arrow,
+body.dark-mode .about-signoff span,
+body.dark-mode .faq-list summary::after { color: #cbd0a1; }
+body.dark-mode .footer-brand em,
+body.dark-mode .brand-name em { color: #cbd0a1; }
+@media (max-width: 560px) {
+  .header-actions { gap: 9px; }
+  .theme-toggle { min-height: 30px; padding: 5px 8px; }
+}
