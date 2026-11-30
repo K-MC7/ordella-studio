@@ -199,3 +199,67 @@ h2 { font-size: clamp(36px, 4vw, 49px); margin-bottom: 0; }
   .hero-sprig, .tiny-leaf { animation: none !important; }
   .product-card .product-visual { transition: none; }
 }
+
+
+/* Readability and wider desktop layout refinement */
+@media (min-width: 851px) {
+  .section-shell { width: min(1320px, 91%); }
+  .site-header { padding-left: 4.5%; padding-right: 4.5%; }
+  .hero { min-height: 660px; grid-template-columns: 1.02fr .98fr; padding-top: 70px; padding-bottom: 105px; }
+  .hero-copy { padding-left: 3%; }
+  .hero-art { height: 490px; }
+  .art-wash { width: 430px; height: 430px; }
+  .preview-paper { width: 285px; min-height: 365px; padding: 25px 26px; }
+  .paper-title { font-size: 33px; }
+  .collection { padding-top: 112px; padding-bottom: 105px; }
+  .product-grid { gap: 30px; }
+  .product-visual { height: 345px; }
+  .mini-sheet { transform: scale(1.08) rotate(-3deg); }
+  .money-sheet { transform: scale(1.08) rotate(2deg); }
+  .study-sheet { transform: scale(1.08) rotate(-1deg); }
+  .about { gap: 75px; padding-top: 115px; padding-bottom: 120px; }
+  .about-art { min-height: 500px; }
+  .about-circle { width: 390px; height: 390px; }
+  .about-branch { width: 265px; height: 370px; }
+  .faq-section { padding-left: 4.5%; padding-right: 4.5%; }
+  .faq-shell { width: min(1240px, 100%); gap: 115px; }
+}
+body { font-size: 15px; line-height: 1.8; }
+.main-nav { font-size: 12px; }
+.header-link { font-size: 12px; }
+.hero-intro { font-size: 14px; max-width: 455px; }
+.hero-note { font-size: 14px; }
+.eyebrow { font-size: 11px; }
+.section-side-note { font-size: 12px; max-width: 330px; }
+.product-info h3 { font-size: 21px; }
+.product-info p { font-size: 11px; }
+.product-tag { font-size: 9px; }
+.collection-footnote { font-size: 14px; }
+.about-copy > p:not(.eyebrow) { font-size: 13px; }
+.about-copy .about-lead { font-size: 18px !important; }
+.values-row span { font-size: 10px; }
+.faq-heading > p:not(.eyebrow), .faq-list details p { font-size: 12px; }
+.faq-list summary { font-size: 18px; }
+.membership-heading > p:last-child { font-size: 13px; }
+.plan-kicker { font-size: 9px; }
+.plan-description { font-size: 11px; }
+.plan-card ul { font-size: 11px; }
+.plan-action { font-size: 10px; }
+.membership-note { font-size: 13px; }
+@media (max-width: 850px) {
+  .section-shell { width: 92%; }
+  .hero { grid-template-columns: 1fr 1fr; }
+  .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .product-visual { height: 270px; }
+  .product-info h3 { font-size: 18px; }
+  .about { gap: 35px; }
+  .faq-shell { gap: 35px; }
+}
+@media (max-width: 650px) {
+  .section-shell { width: 88%; }
+  .hero { display: flex; flex-direction: column; }
+  .product-grid { grid-template-columns: 1fr; gap: 35px; }
+  .product-visual { height: 300px; }
+  .product-info h3 { font-size: 20px; }
+  .faq-shell { display: block; }
+}
