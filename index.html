@@ -1,9 +1,9 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Thoughtfully designed digital tools to help you plan, organise and make everyday life feel simpler.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ordella Studio creates thoughtful digital tools for calmer, more organised everyday life.">
   <title>Ordella Studio — Plan. Organise. Create.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,85 +11,210 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="announcement">✦ Thoughtful digital tools for everyday life ✦</div>
+  <div class="announcement">Thoughtful digital tools for everyday life</div>
+
   <header class="site-header">
-    <a class="brand" href="#" aria-label="Ordella Studio home">
-      <svg class="brand-leaf" viewBox="0 0 64 64" aria-hidden="true">
-        <path d="M32 54C30 35 37 15 57 7C57 28 49 45 32 54Z" fill="currentColor"/>
-        <path d="M29 52C27 34 17 20 5 18C7 36 15 48 29 52Z" fill="currentColor" opacity=".72"/>
-        <path d="M31 57C32 38 41 25 52 15" fill="none" stroke="#f8f5ee" stroke-width="1.7" stroke-linecap="round"/>
+    <a class="brand" href="#home" aria-label="Ordella Studio home">
+      <svg class="brand-mark" viewBox="0 0 52 52" aria-hidden="true">
+        <path d="M25.8 43.5C24.8 31.7 29.1 18.1 42.5 9.2C44.1 24.7 37.5 37.6 25.8 43.5Z"/>
+        <path d="M25.8 43.5C24.8 31.7 19.5 18.8 7.5 12.3C5.7 27.1 12.4 39.1 25.8 43.5Z"/>
+        <path d="M25.8 45V21.8M25.8 34.1L14.2 22.5M25.8 29.5L37.1 18.3"/>
       </svg>
-      <span>ordella <small>STUDIO</small></span>
+      <span class="brand-name">ordella <em>studio</em></span>
     </a>
-    <nav aria-label="Main navigation">
-      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#shop">The collection</a>
+      <a href="#about">Our story</a>
+      <a href="#faq">FAQs</a>
     </nav>
-    <a class="nav-cta" href="#shop">Explore shop <span>↗</span></a>
+    <a class="header-link" href="#shop">Explore the shop <span>↗</span></a>
   </header>
 
   <main>
-    <section class="hero" id="home">
+    <section class="hero section-shell" id="home">
       <div class="hero-copy">
-        <p class="eyebrow">DIGITAL GOODS FOR EVERYDAY LIFE</p>
-        <h1>Plan. Organise.<br><em>Create.</em></h1>
-        <p class="intro">Thoughtful templates and tools to help you stay organised, achieve more and enjoy the process.</p>
-        <a class="button" href="#shop">Explore the collection <span>→</span></a>
-        <p class="small-note">Simple resources. A little more breathing room.</p>
+        <p class="eyebrow"><span class="eyebrow-line"></span> A little more clarity, every day</p>
+        <h1>Make space for<br><i>what matters.</i></h1>
+        <p class="hero-intro">Beautifully simple digital planners and practical tools to help you organise your days, find your rhythm and make room for the things you love.</p>
+        <a class="primary-button" href="#shop">Discover the collection <span>↗</span></a>
+        <p class="hero-note">Made with intention. Designed for real life.</p>
       </div>
-      <div class="hero-art" role="img" aria-label="Illustration of a calm workspace with a planner, plant and coffee">
-        <div class="sun"></div><div class="plant"><i></i><i></i><i></i><b></b></div>
-        <div class="books"><span>MAKE SPACE FOR WHAT MATTERS</span><span>little steps, lovely days</span></div>
-        <div class="mug"></div>
-        <div class="planner"><span>today's plan</span><div></div><div></div><div></div><div></div><small>one thing at a time</small></div>
+      <div class="hero-art" aria-label="Botanical illustration and planner preview">
+        <div class="art-wash"></div>
+        <svg class="hero-sprig sprig-one" viewBox="0 0 180 260" aria-hidden="true">
+          <path d="M24 238C62 184 89 119 145 22"/>
+          <path d="M61 177C26 174 15 150 18 123C47 128 67 145 61 177Z"/>
+          <path d="M82 139C48 126 43 99 53 75C79 89 93 111 82 139Z"/>
+          <path d="M105 99C81 76 88 49 107 29C125 52 128 79 105 99Z"/>
+          <path d="M48 204C75 207 94 225 94 249C66 249 48 234 48 204Z"/>
+          <path d="M96 119C122 119 142 134 147 158C119 162 99 147 96 119Z"/>
+        </svg>
+        <div class="preview-paper">
+          <div class="paper-top"><span>ORDINARY DAYS, WELL PLANNED</span><span>01 / 04</span></div>
+          <div class="paper-title">A week to feel<br><i>more like you.</i></div>
+          <div class="paper-rule"></div>
+          <div class="paper-days">
+            <div><b>MON</b><span>Set your intentions</span><i></i><i></i></div>
+            <div><b>TUE</b><span>One thing at a time</span><i></i><i></i></div>
+            <div><b>WED</b><span>Make room to reset</span><i></i><i></i></div>
+          </div>
+          <div class="paper-bottom"><span>NOTES & LITTLE THOUGHTS</span><span>♡</span></div>
+        </div>
+        <span class="art-caption">A softer way to stay organised</span>
+        <svg class="tiny-leaf" viewBox="0 0 70 90" aria-hidden="true"><path d="M9 78C8 43 29 15 61 7C63 40 43 69 9 78Z"/><path d="M9 78L51 22"/></svg>
+      </div>
+      <div class="hero-bottom-sprig" aria-hidden="true">✳ <span>Thoughtful by nature</span> ✳</div>
+    </section>
+
+    <section class="intro-strip">
+      <div class="strip-leaf">✳</div>
+      <p>Less overwhelm. More intention. <i>A little order, a lot more room to grow.</i></p>
+      <div class="strip-leaf">✳</div>
+    </section>
+
+    <section class="collection section-shell" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> The Ordella collection</p>
+          <h2>Small tools for <i>everyday life.</i></h2>
+        </div>
+        <p class="section-side-note">A considered collection of digital essentials, created to make planning feel a little more peaceful.</p>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-visual visual-weekly">
+            <span class="product-index">01 / PLAN</span>
+            <div class="mini-sheet weekly-sheet">
+              <small>YOUR WEEK, GENTLY</small><strong>Weekly<br><i>reset</i></strong>
+              <div class="mini-lines"><span>MONDAY</span><i></i><i></i><span>TUESDAY</span><i></i><i></i><span>WEDNESDAY</span><i></i></div>
+              <b class="mini-stamp">A FRESH START</b>
+            </div>
+            <svg class="card-leaf leaf-a" viewBox="0 0 80 110" aria-hidden="true"><path d="M9 100C10 55 35 18 69 8C73 49 50 88 9 100Z"/><path d="M9 100L59 24"/></svg>
+          </div>
+          <div class="product-info"><div><h3>Everyday Reset Bundle</h3><p>Weekly planner, daily pages, habits and little goals.</p></div><span class="product-arrow">↗</span></div>
+          <span class="product-tag">For a calmer routine</span>
+        </article>
+
+        <article class="product-card">
+          <div class="product-visual visual-money">
+            <span class="product-index">02 / ORGANISE</span>
+            <div class="mini-sheet money-sheet">
+              <small>A CLEARER VIEW</small><strong>Money<br><i>clarity</i></strong>
+              <div class="money-bars"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="money-total"><span>MONTHLY OVERVIEW</span><b>your plan, at a glance</b></div>
+            </div>
+            <svg class="card-leaf leaf-b" viewBox="0 0 80 110" aria-hidden="true"><path d="M9 100C10 55 35 18 69 8C73 49 50 88 9 100Z"/><path d="M9 100L59 24"/></svg>
+          </div>
+          <div class="product-info"><div><h3>Money Clarity Kit</h3><p>A simple space for budgets, spending and savings goals.</p></div><span class="product-arrow">↗</span></div>
+          <span class="product-tag">For mindful money moments</span>
+        </article>
+
+        <article class="product-card">
+          <div class="product-visual visual-study">
+            <span class="product-index">03 / CREATE</span>
+            <div class="mini-sheet study-sheet">
+              <small>THOUGHTFULLY IN MOTION</small><strong>Study &<br><i>work flow</i></strong>
+              <div class="task-row"><b>01</b><span>Priorities</span><i>○</i></div>
+              <div class="task-row"><b>02</b><span>Projects</span><i>○</i></div>
+              <div class="task-row"><b>03</b><span>Next steps</span><i>○</i></div>
+              <div class="study-foot">FOCUS ON WHAT'S NEXT</div>
+            </div>
+            <svg class="card-leaf leaf-c" viewBox="0 0 80 110" aria-hidden="true"><path d="M9 100C10 55 35 18 69 8C73 49 50 88 9 100Z"/><path d="M9 100L59 24"/></svg>
+          </div>
+          <div class="product-info"><div><h3>Study & Work Planner</h3><p>Keep assignments, projects and deadlines in one place.</p></div><span class="product-arrow">↗</span></div>
+          <span class="product-tag">For ideas taking shape</span>
+        </article>
+      </div>
+      <p class="collection-footnote"><span>✳</span> Preview designs are a first look at the collection. Product details will be added as each download is ready.</p>
+    </section>
+
+    <section class="quote-band">
+      <svg viewBox="0 0 90 130" class="quote-sprig" aria-hidden="true"><path d="M43 125C37 86 43 47 68 8"/><path d="M43 90C14 86 5 65 9 44C34 48 48 64 43 90Z"/><path d="M48 65C26 48 30 27 46 12C63 30 65 49 48 65Z"/></svg>
+      <p>“A little structure can make<br>room for a lot of <i>possibility.</i>”</p>
+      <span>THE ORDella STUDIO APPROACH</span>
+      <svg viewBox="0 0 90 130" class="quote-sprig quote-sprig-right" aria-hidden="true"><path d="M43 125C37 86 43 47 68 8"/><path d="M43 90C14 86 5 65 9 44C34 48 48 64 43 90Z"/><path d="M48 65C26 48 30 27 46 12C63 30 65 49 48 65Z"/></svg>
+    </section>
+
+    <section class="about section-shell" id="about">
+      <div class="about-art">
+        <div class="about-circle"></div>
+        <svg class="about-branch" viewBox="0 0 260 360" aria-hidden="true">
+          <path d="M34 338C81 270 109 179 221 24"/>
+          <path d="M75 269C29 269 8 239 14 202C52 210 79 234 75 269Z"/>
+          <path d="M105 216C61 199 53 164 70 129C105 149 121 181 105 216Z"/>
+          <path d="M140 158C106 130 111 94 139 62C168 94 170 130 140 158Z"/>
+          <path d="M173 103C154 69 171 39 205 20C223 55 211 86 173 103Z"/>
+          <path d="M54 301C91 298 119 317 126 350C91 357 62 337 54 301Z"/>
+        </svg>
+        <span class="about-art-caption">GROW AT YOUR OWN PACE</span>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A little about us</p>
+        <h2>Created for the<br><i>in-between moments.</i></h2>
+        <p class="about-lead">Ordella Studio began with a simple thought: getting organised should help life feel lighter, not fuller.</p>
+        <p>We believe useful tools can be beautiful without being complicated. The best planner is one you enjoy returning to — one that gives your thoughts somewhere to land and your next steps a little more shape.</p>
+        <p>That’s why we’re creating a thoughtful collection of digital pages for everyday routines, personal goals, money moments, study and work. Each one is designed with calm details, clear spaces and room for real life to happen.</p>
+        <div class="values-row">
+          <span><i>01</i> Simple by design</span>
+          <span><i>02</i> Thoughtful details</span>
+          <span><i>03</i> Room to grow</span>
+        </div>
+        <div class="about-signoff">With intention, <span>Ordella Studio</span> <b>✳</b></div>
       </div>
     </section>
 
-    <section class="shop-section" id="shop">
-      <div class="section-heading"><p class="eyebrow">THE ORDELLA COLLECTION</p><h2>Find your kind of organisation</h2><p>Useful little tools for the things that fill your days.</p></div>
-      <div class="category-grid">
-        <article class="category-card">
-      <div class="card-art art-one"><div class="paper-preview weekly-preview">
-        <span class="preview-kicker">ORDELLA · WEEKLY</span><strong>My week</strong>
-        <div class="week-days"><i>MON</i><i>TUE</i><i>WED</i><i>THU</i><i>FRI</i><i>SAT</i><i>SUN</i></div>
-        <div class="week-lines"><b></b><b></b><b></b><b></b></div><small>little steps, lovely days</small>
-      </div></div><div class="card-caption"><h3>Everyday organisation</h3><span>01</span></div></article>
-        <article class="category-card">
-      <div class="card-art art-two"><div class="paper-preview budget-preview">
-        <span class="preview-kicker">ORDELLA · MONEY</span><strong>Monthly budget</strong>
-        <div class="budget-total"><small>MONTHLY OVERVIEW</small><b>€  ———</b></div>
-        <div class="budget-rows"><i>Income <b></b></i><i>Essentials <b></b></i><i>Savings <b></b></i></div>
-        <small class="preview-foot">spend with intention</small>
-      </div></div><div class="card-caption"><h3>Money &amp; budgeting</h3><span>02</span></div></article>
-        <article class="category-card">
-      <div class="card-art art-three"><div class="paper-preview project-preview">
-        <span class="preview-kicker">ORDELLA · PROJECTS</span><strong>Project notes</strong>
-        <div class="project-labels"><i>TO DO</i><i>IN PROGRESS</i><i>DONE</i></div>
-        <div class="project-lines"><b></b><b></b><b></b></div>
-        <small class="preview-foot">one thing at a time</small>
-      </div></div><div class="card-caption"><h3>Work &amp; business</h3><span>03</span></div></article>
-        <article class="category-card">
-      <div class="card-art art-four"><div class="paper-preview study-preview">
-        <span class="preview-kicker">ORDELLA · STUDY</span><strong>Study planner</strong>
-        <div class="study-top"><i></i><i></i><i></i></div>
-        <div class="study-lines"><b></b><b></b><b></b><b></b></div>
-        <small class="preview-foot">focus on what matters</small>
-      </div></div><div class="card-caption"><h3>Study &amp; productivity</h3><span>04</span></div></article>
+    <section class="faq-section" id="faq">
+      <div class="faq-shell">
+        <div class="faq-heading">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Good to know</p>
+          <h2>A few things<br><i>you might wonder.</i></h2>
+          <p>Some helpful details about digital products and how to make them part of your everyday.</p>
+          <svg class="faq-leaf" viewBox="0 0 100 130" aria-hidden="true"><path d="M12 119C13 66 44 22 88 10C91 60 62 104 12 119Z"/><path d="M12 119L75 28"/></svg>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>What are digital products?</summary>
+            <p>They are downloadable files you can use on a compatible device or print at home. The exact file types and included pages will be listed with each product when the collection launches.</p>
+          </details>
+          <details>
+            <summary>Can I use the planners on a tablet?</summary>
+            <p>The collection is being designed with digital use in mind. Compatibility can vary by device and note-taking app, so each product page will explain the intended format and use before purchase.</p>
+          </details>
+          <details>
+            <summary>Will I be able to print the pages?</summary>
+            <p>Where a product includes print-friendly pages, this will be clearly mentioned in its description. Printing results can vary depending on your printer, paper and settings.</p>
+          </details>
+          <details>
+            <summary>How will downloads be delivered?</summary>
+            <p>Download and delivery details will be confirmed when the shop is ready. We’ll make the steps clear on each product page before anything is available to purchase.</p>
+          </details>
+          <details>
+            <summary>Can I share a purchased file?</summary>
+            <p>Products are intended for the personal use of the purchaser. Please don’t redistribute, resell or share the original files. The final licence details will appear with each product.</p>
+          </details>
+          <details>
+            <summary>Are the products available yet?</summary>
+            <p>Ordella Studio is still preparing its first collection. The previews on this page show the direction of the designs; product availability and shop details will be announced once everything is ready.</p>
+          </details>
+        </div>
       </div>
-      <p class="coming-soon">Our first collection is taking shape. Products coming soon.</p>
     </section>
 
-    <section class="promise">
-      <div><b>✧</b><span>Made to be useful</span></div><div><b>↓</b><span>Digital downloads</span></div><div><b>♡</b><span>Designed with care</span></div><div><b>⌁</b><span>A calmer everyday</span></div>
+    <section class="closing section-shell">
+      <svg class="closing-sprig" viewBox="0 0 120 150" aria-hidden="true"><path d="M12 140C20 89 50 45 102 12"/><path d="M25 111C-1 95 0 70 14 49C38 69 42 91 25 111Z"/><path d="M51 76C35 49 47 27 72 12C87 40 78 63 51 76Z"/></svg>
+      <p class="eyebrow">A gentler kind of getting things done</p>
+      <h2>Make room for <i>your next chapter.</i></h2>
+      <a class="primary-button" href="#shop">Explore the collection <span>↗</span></a>
+      <p class="closing-note">Plan. Organise. Create.</p>
     </section>
-
-    <section class="about" id="about">
-      <div class="about-mark">o.</div>
-      <div><p class="eyebrow">A NOTE FROM ORDELLA</p><h2>Make room for what matters.</h2><p>Ordella Studio is a little corner for thoughtful digital resources — practical planners, gentle routines and simple tools designed to bring more clarity to everyday life.</p></div>
-    </section>
-
-    <section class="faq" id="faq"><p class="eyebrow">GOOD TO KNOW</p><h2>Frequently asked questions</h2><details><summary>What are digital downloads?</summary><p>They are files you can download and use digitally or print at home. Product-specific instructions will be included with each listing.</p></details><details><summary>Are the products available yet?</summary><p>We're preparing the first Ordella collection. Check back soon for updates.</p></details><details><summary>Can I contact you with a question?</summary><p>Yes — use the contact section below once the shop email is set up.</p></details></section>
   </main>
 
-  <footer id="contact"><div class="footer-brand">ordella <span>STUDIO</span></div><p>Plan · Organise · Create</p><a href="mailto:hello@example.com">Contact us</a><small>© 2026 Ordella Studio. Working brand concept.</small></footer>
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home">ordella <em>studio</em></a>
+    <p>Thoughtful digital tools for everyday life.</p>
+    <div class="footer-links"><a href="#about">Our story</a><a href="#faq">FAQs</a><a href="mailto:hello@example.com">Get in touch</a></div>
+    <div class="footer-bottom"><span>© 2026 Ordella Studio</span><span>Made with intention <b>✳</b></span></div>
+  </footer>
 </body>
 </html>
