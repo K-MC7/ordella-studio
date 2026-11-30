@@ -261,6 +261,28 @@
 
   <script>
     (function () {
+      const toggle = document.getElementById('theme-toggle');
+      if (!toggle) return;
+      const savedTheme = localStorage.getItem('ordella-theme');
+      if (savedTheme === 'dark') document.body.classList.add('dark-mode');
+      const updateToggle = () => {
+        const dark = document.body.classList.contains('dark-mode');
+        toggle.setAttribute('aria-pressed', String(dark));
+        toggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+        toggle.querySelector('.theme-toggle-icon').textContent = dark ? '☼' : '☾';
+        toggle.querySelector('.theme-toggle-label').textContent = dark ? 'Light' : 'Dark';
+      };
+      updateToggle();
+      toggle.addEventListener('click', () => {
+        const dark = document.body.classList.toggle('dark-mode');
+        localStorage.setItem('ordella-theme', dark ? 'dark' : 'light');
+        updateToggle();
+      });
+    })();
+  </script>
+
+  <script>
+    (function () {
       const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       if (reduceMotion || !('IntersectionObserver' in window)) return;
       const targets = document.querySelectorAll(
