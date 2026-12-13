@@ -767,3 +767,63 @@ body.dark-mode .header-actions .theme-toggle:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .header-actions .theme-toggle-icon { transition: none; }
 }
+
+
+/* Everyday Reset product preview gallery */
+.bundle-preview-showcase {
+  margin: 76px auto 10px;
+  padding: 52px 0 8px;
+  border-top: 1px solid var(--line);
+}
+.bundle-preview-heading { text-align: center; max-width: 650px; margin: 0 auto 34px; }
+.bundle-preview-heading .eyebrow { justify-content: center; }
+.bundle-preview-heading h3 {
+  margin: 12px 0 10px;
+  color: var(--ink);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(30px, 3vw, 42px);
+  font-weight: 500;
+}
+.bundle-preview-heading h3 i { color: var(--olive); font-weight: 500; }
+.bundle-preview-heading > p:last-child { color: var(--muted); font-size: 14px; }
+.bundle-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+.bundle-preview-card {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--paper);
+  box-shadow: 0 12px 30px rgba(58, 60, 45, .055);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.bundle-preview-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 38px rgba(58, 60, 45, .09);
+}
+.bundle-preview-card img { display: block; width: 100%; height: auto; }
+.bundle-preview-card figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 17px 19px 19px;
+  border-top: 1px solid var(--line);
+}
+.bundle-preview-card figcaption strong { color: var(--ink); font-size: 14px; font-weight: 600; }
+.bundle-preview-card figcaption span { color: var(--muted); font-size: 12px; }
+body.dark-mode .bundle-preview-card { background: #111315; border-color: #34382e; }
+body.dark-mode .bundle-preview-card figcaption { border-color: #34382e; }
+@media (max-width: 850px) {
+  .bundle-preview-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .bundle-preview-showcase { margin-top: 54px; padding-top: 38px; }
+  .bundle-preview-grid { grid-template-columns: 1fr; gap: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bundle-preview-card { transition: none; }
+  .bundle-preview-card:hover { transform: none; }
+}
